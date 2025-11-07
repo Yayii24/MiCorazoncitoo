@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perdón mi amorcito</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <div class="inicio">
+    <img src="perdon.png" alt="Perdón" class="titulo-img" />
+    <p class="mensaje">Amor, perdón si hice dos páginas, es que tuve un problema con la otra y ya no pude agregar tu cartita en esha, pero te hice esta y como recompensa agregue unos cuponcitos extra al final jiji 🥰</p>
+    <button id="pressBtn" class="boton-principal">🔒 Pícale 999 veces para desbloquear la carta 🔒</button>
+    <div id="contador" class="contador">0 / 999</div>
+    <button id="verCartaBtn" class="boton-secundario bloqueado">🔒 Ver carta 🔒</button>
+  </div>
+
+  <section id="seccionCarta" class="hidden">
+    <h2 class="subtitulo">Carta para mi nani ✨</h2>
+    <audio id="audioCarta" src="cancion.mp3" controls></audio>
+
+    <div class="carta-contenedor">
+      <img id="cartaImg" src="carta1.png" alt="Carta" class="imagen-carta" />
+    </div>
+
+    <div class="botones-navegar">
+      <button id="prevCarta" class="navegar-btn">⬅️</button>
+      <button id="nextCarta" class="navegar-btn">➡️</button>
+    </div>
+
+    <p id="paginaIndicador" class="indicador">1 / 4</p>
+    <button id="desbloquearRegaloBtn" class="boton-secundario hidden">🎁 Ver regalo 🎁</button>
+  </section>
+
+  <section id="seccionRegalo" class="hidden">
+    <div class="titulo-cupon">
+      <h2>Gracias por ser la mejor novia 💖</h2>
+    </div>
+
+    <div class="cupones-contenedor">
+      <img id="cuponImg" src="cupon1.png" alt="Cupón" class="imagen-cupon" />
+    </div>
+
+    <div class="botones-todo">
+      <div class="botones-navegar">
+        <button id="prevCupon" class="navegar-btn">⬅️</button>
+        <button id="nextCupon" class="navegar-btn">➡️</button>
+      </div>
+
+      <p id="cuponIndicador" class="indicador">1 / 8</p>
+
+      <a id="downloadBtn" class="boton-secundario" href="#" download>Descargar cupón</a>
+      <button id="volverInicio" class="boton-secundario">Volver al inicio 🔙</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

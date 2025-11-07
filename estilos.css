@@ -1,0 +1,176 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  background: url('fondo.jpg') center top / cover no-repeat fixed;
+  color: #000;
+  overflow-x: hidden;
+}
+
+/* --- inicio --- */
+.inicio {
+  padding: 60px 20px;
+}
+
+.titulo-img {
+  width: 90%;
+  max-width: 450px;
+  margin-bottom: 10px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mensaje {
+  font-size: 1.1em;
+  background: rgba(255, 255, 255, 0.5);
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: #000;
+}
+
+.boton-principal {
+  margin-top: 20px;
+  padding: 15px 25px;
+  font-size: 1em;
+  border: none;
+  border-radius: 25px;
+  background: #ffb6b9;
+  color: #000;
+  box-shadow: 0 0 12px rgba(255, 182, 185, 0.6);
+  transition: transform 0.2s;
+}
+
+.boton-principal:active {
+  transform: scale(0.95);
+}
+
+.boton-secundario {
+  margin-top: 15px;
+  padding: 12px 25px;
+  font-size: 1em;
+  border: none;
+  border-radius: 25px;
+  background: #ffd6a5;
+  color: #000;
+  box-shadow: 0 0 12px rgba(255, 214, 165, 0.6);
+  cursor: pointer;
+}
+
+.boton-secundario:hover {
+  background: #ffb6b9;
+}
+
+.bloqueado {
+  opacity: 0.6;
+  pointer-events: none;
+  background: #ccc;
+  color: #555;
+}
+
+.contador {
+  margin-top: 10px;
+  font-size: 1em;
+  color: #333;
+  opacity: 0.8;
+}
+
+/* --- carta y regalos --- */
+.subtitulo {
+  font-size: 1.4em;
+  margin-top: 16px;
+  color: #000;
+}
+
+.carta-contenedor,
+.cupones-contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 8px auto;
+}
+
+.imagen-carta,
+.imagen-cupon {
+  width: 90%;
+  max-width: 420px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 14px;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Título con fondo */
+.titulo-cupon {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin: 10px auto 0 auto;
+}
+
+/* Botones y secciones */
+.botones-navegar {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.botones-todo {
+  margin-top: 10px;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.navegar-btn {
+  font-size: 1.4em;
+  background: #ffcdb2;
+  border: none;
+  color: #000;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  box-shadow: 0 0 10px rgba(255, 203, 181, 0.6);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.navegar-btn:hover {
+  background: #ffb4a2;
+  transform: scale(1.1);
+}
+
+.indicador {
+  font-size: 0.9em;
+  color: #000;
+}
+
+.hidden {
+  display: none;
+}
+
+.pulse {
+  animation: pulse 0.3s;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Animaciones */
+.animar {
+  animation: fadeScale 0.35s ease-in-out;
+}
+
+@keyframes fadeScale {
+  0%   { opacity: 0; transform: scale(0.95); }
+  50%  { opacity: 0.7; transform: scale(1.02); }
+  100% { opacity: 1; transform: scale(1); }
+}
